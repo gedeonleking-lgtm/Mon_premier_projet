@@ -1,3 +1,4 @@
 # Mon premier projet
 Bonjour! ceci est mon premier projet avec Git et Github.
 Je suis un etudiant en Genie Informatique des Systemes Logistiques Intelligent. Mon objectif est de devenir un excellent developpeur logiciel.  
+J'apprend a utiliser Git et Github.
